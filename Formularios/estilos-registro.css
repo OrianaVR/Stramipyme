@@ -1,0 +1,287 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato&family=Poppins&display=swap');
+
+
+*{
+    margin: 0%;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    
+    background: #000066;
+}
+
+.container{
+    width: 500px;
+    background-color: #fff;
+    border: 5px solid #00009e;
+    border-radius: 7px;
+    text-align: center;
+
+}
+
+.container header{
+    font-family: Poppins, sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    margin: 0 0 20px 0;
+}
+
+.container .form-princ{
+    font-family: Poppins, sans-serif;
+    width: 100%;
+    overflow: hidden;
+
+}
+
+.form-princ form{
+    width: 400%;
+    display: flex;
+    justify-content: center;
+
+}
+
+.form-princ form .pagina{
+    width: 25%;
+    transition: margin-left 0.5s ease-in-out;
+}
+
+.form-princ form .pagina .titulo{
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.form-princ form .pagina .campo{
+    height: 50px;
+    width: 350px;
+    margin: 40px auto;
+    display: flex;
+
+}
+
+.form-princ form .pagina .info{
+    flex-direction: column;
+}
+
+.form-princ form .pagina .person{
+    display: flex;
+    flex-direction: row;
+}
+
+.form-princ form .pagina .campo input{
+    font-family: Poppins, sans-serif;
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+    border: none;
+    background-color: #0000663a;
+}
+
+.form-princ form .pagina .campo input:hover{
+    cursor: pointer;
+}
+
+.form-princ form .pagina .campo input::placeholder{
+    text-align: center;
+}
+
+.form-princ form .pagina .campo select{
+    font-family: Poppins, sans-serif;
+    margin-left: 12px;
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+    border: none;
+    padding-left: 15px ;
+    background-color: #0000663a;
+}
+
+.form-princ form .pagina .campo select:hover{
+    cursor: pointer;
+}
+
+
+.form-princ form .pagina .campo button{
+    font-family: Poppins, sans-serif;
+    width: 150px;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    background: #00009e;
+    color: #fff;
+}
+
+.form-princ form .pagina .campo button:hover{
+    background: #F25E3D;
+    cursor: pointer;
+}
+
+.form-princ form .pagina .btns{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+
+.container .progress-bar{
+
+    font-family: Poppins, sans-serif;
+    display: flex;
+    margin: 25px 0;
+    border-bottom: 3px solid #00009e;
+
+}
+
+.container .progress-bar .paso{
+    gap: 5px;
+    width: 100%;
+    position: relative;
+}
+
+.progress-bar .paso p{
+    justify-content: space-between;
+    font-size: 18px;
+    font-weight: 500;
+    color: #000066;
+    margin-bottom: 8px;
+}
+
+.progress-bar .paso p.active{
+    color: #F25E3D;
+    transition: 0.5s;
+}
+
+
+.progress-bar .paso .num{
+    position: relative;
+    width: 30px;
+    height: 30px;
+    border: 2px solid #000;
+    border-radius: 50%;
+    display: inline-block;
+    font-weight: 500;
+    font-size: 17px;
+    line-height: 25px;
+}
+
+.progress-bar .paso .num.active{
+    border-color: #F25E3D;
+    background: #F25E3D;
+    transition: 0.5s;
+}
+
+
+.progress-bar .paso .num span{
+    font-weight: 500;
+    font-size: 17px;
+    position: absolute;
+    transform: translateX(-50%);
+}
+
+.progress-bar .paso .num.active span{
+    display: none;
+}
+
+
+.progress-bar .paso .check{
+    display: none;
+    position: absolute;
+    left: 50%;
+    top: 70%;
+    font-size: 15px;
+    transform: translate(-50%, -50%);
+}
+
+.progress-bar .paso .check.active{
+    display: block;
+    color: #fff;
+}
+
+
+.progress-bar .paso .num:before,
+.progress-bar .paso .num:after{
+    position: absolute;
+    content: '';
+    width: 85px;
+    height: 3px;
+    bottom: 11px;
+    right: -90px;
+    background: #000;
+}
+
+.progress-bar .paso:last-child .num:before,
+.progress-bar .paso:last-child .num:after{
+    display: none;
+}
+
+.progress-bar .paso .num.active:after{
+    background: #F25E3D;
+    animation: mov_Linea 0.3s linear forwards;
+    transform: scaleX(0);
+    transform-origin:left ;
+}
+
+@keyframes mov_Linea{
+    100%{
+        transform:scaleX(1);
+    }
+}
+
+/*estilos para mostrar contraseña*/
+
+.ojos{
+    display: flex;
+    top: 78.6%;
+    left: 61%;
+}
+
+#ocultar{
+    display: none;
+}
+
+#mostrar, #ocultar{
+    cursor: pointer;
+}
+
+.error{
+    color: #ff0000;
+    font-style: italic;
+    font-size: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

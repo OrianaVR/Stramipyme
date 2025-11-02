@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./estilos-registro.css">
+    <script src="https://kit.fontawesome.com/3d371ca77b.js"></script>
+    <title>Document</title>
+</head>
+<body>
+
+    <main>
+
+    <div class="container">
+        <header>Registro de Usuario</header>
+
+        <div class="progress-bar">
+            <div class="paso">
+                <p>D.Person</p>
+                <div class="num">
+                    <span>1</span>
+                </div>
+                <div class="check fas fa-check"></div>
+            </div>
+            
+            <div class="paso">
+                <p>D.Adicio</p>
+                <div class="num">
+                    <span>2</span>
+                </div>
+                <div class="check fas fa-check"></div>
+            </div>
+        
+            <div class="paso">
+                <p>D.Empresa</p>
+                <div class="num">
+                    <span>3</span>
+                </div>
+                <div class="check fas fa-check"></div>
+            </div>
+        
+            <div class="paso">
+                <p>Usuario</p>
+                <div class="num">
+                    <span>4</span>
+                </div>
+                <div class="check fas fa-check"></div>
+            </div>
+        </div>
+        
+
+        <div class="form-princ">
+            <form action="#" id="formulario">
+
+                <!-- Pagina 1 -->
+                
+                <div class="pagina movPag">
+                    <div class="titulo">Datos Personales</div>
+                    <div class="campo info">
+                        <div class="label">Nombres <b class="error" id="nombres-error"></b> </div>
+                        <input type="text" id="nombres" name="Nombre" placeholder="Nombres">
+                    </div>
+                    <div class="campo info">
+                        <div class="label">Apellidos <b class="error" id="apellidos-error"></b> </div>
+                        <input type="text" id="apellidos" name="Apellido" placeholder="Apellidos">
+                    </div>
+                    <div class="campo info">
+                        <div class="label">Numero de Celular <b class="error" id="celular-error"></b> </div>
+                        <input type="text" id="Numero-Celular" name="Numcel" placeholder="Numero Celular">
+                    </div>
+                    <div class="campo info person">
+                        <div class="label"> Persona Natural <b class="error" id="pnatural-error"></b> </div>
+                        <input type="radio" name="persona" id="persona-natural">
+                        <div class="label"> Persona Juridica <b class="error" id="pjuridica-error"></b> </div>
+                        <input type="radio" name="persona" id="persona-juridica">
+                    </div>
+
+                    <div class="campo sigPag btns ">
+                        <button  class="adelantar-pag2 ">Siguiente</button>
+                    </div>
+                    
+                </div>
+
+                <!-- Pagina 2 -->
+                
+                <div class="pagina movPag">
+                    <div class="titulo">Datos Adicionales</div>
+                    <div class="campo info">
+                        <div class="label">Fecha de nacimiento <b class="error" id="nacimiento-error"></b> </div>
+                        <input type="date" id="fechanac" name="Fechnac" placeholder="fecha de nacimiento">
+                    </div>
+
+                    <div class="campo info">
+                        <div class="label" id="sexo-error">Sexo</div>
+                        <select id="sexo">
+                        <option value="-1" selected disabled>Seleccciona una opcion</option>
+                        <option value="0">Mujer</option>
+                        <option value="1">Hombre</option>
+                        <option value="2">Prefiero no responder</option>
+                        <option value="3">Otro</option>
+                    </select>
+
+                </div>
+
+                <div class="campo btns">
+                    <button class="volver-pag1">Atras</button>
+                    <button class="adelantar-pag3">Siguiente</button>
+                </div>
+                    
+                </div>
+
+
+            
+                
+                <!-- Pagina 3 -->
+                
+                <div class="pagina movPag">
+                    <div class="titulo">Informacion de la empresa</div>
+                    <div class="campo info">
+                    <div class="label">Nombre de la Empresa <b class="error" id="nom-empr-error"></b></div>
+                        <input type="text" id="nom-empresa" name="Nomempre" placeholder="Nombre de la empresa">
+                    </div>
+                    <div class="campo info">
+                    <div class="label">A que se dedica la empresa <b class="error" id=vocac-error"></b></div>
+                        <input type="text" id="vocacion" name="Vocempre" placeholder="Oferta">
+                    </div>
+                    <div class="campo info">
+                    <div class="label">Numero de la empresa <b class="error" id="num-empr-error"></b></div>
+                        <input type="number" id="Num-empresa" name="Numempre" placeholder="Numero telefonico de empresa">
+                    </div>
+                    <div class="campo info">
+                    <div class="label">Tipo de Empresa <b class="error" id="tipo-empr-error"></b></div>
+                        <select id="tipo">
+                            <option value="-1" selected disabled>Seleccciona una opcion</option>
+                            <option value="0">Micro Empresa</option>
+                            <option value="1">Pequeña Empresa</option>
+                            <option value="2">Mediana Empresa</option>
+                            <option value="3">Otro</option>
+                        </select>
+                    </div>
+
+                    <div class="campo btns">
+                        <button class="volver-pag2">Atras</button>
+                        <button class="adelantar-pag4">Siguiente</button>
+                    </div>
+                    
+
+                </div>
+                
+                <!-- Pagina 4 -->
+                        
+                <div class="pagina movPag">
+                    <div class="titulo">Usuario</div>
+                    <div class="campo info">
+                    <div class="label">Nombre de Usuario <b class="error" id="user-error"></b></div>
+                        <input type="text" id="nom-usuario" name="User" placeholder="Nombre de usuario">
+                    </div>
+                    <div class="campo info">
+                    <div class="label">Correo Electronico <b class="error" id="correo-error"></b></div>
+                        <input type="email" id="Correo-Electronico" name="Correo" placeholder="Correo Electronico">
+                    </div>
+                    <div class="campo info">
+                    <div class="label">Contraseña <b class="error" id="contra-error"></b></div>
+                        <input type="password" id="contraseña" name="Contra" placeholder="Contraseña">
+                        <span class="ojos" onclick="mostrarcontraseña()">
+                            <i id="mostrar" class="fa fa-eye" title="Mostrar Contraseña"></i>
+                            <i id="ocultar" class="fa fa-eye-slash" title="Ocultar Contraseña"></i>
+                        </span>
+                    </div>
+
+                    <div class="campo info">
+                        <div class="label">Confirmar Contraseña <b class="error" id="cocontra-error"></b></div>
+                            <input type="password" id="co-contra" name="Cocontra">
+                        </div>
+                    <div class=" campo btns">
+                        <button class="volver-pag3">Atras</button>
+                        <button class="fin">Registrarse</button>
+                    </div>
+                    
+                </div>
+                
+        
+        
+            </form>
+        </div>
+    </div>
+</main>
+
+
+
+<script src="./registro.js"></script>
+
+
+</body>
+</html>
